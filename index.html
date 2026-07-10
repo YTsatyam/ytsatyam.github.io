@@ -10,25 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .mono {
-            font-family: 'JetBrains Mono', monospace;
-        }
-        /* Custom rule to remove default browser arrow marker on <summary> across browsers */
-        summary::-webkit-details-marker {
-            display: none;
-        }
-        summary {
-            list-style: none;
-        }
+        body { font-family: 'Inter', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        summary::-webkit-details-marker { display: none; }
+        summary { list-style: none; }
     </style>
 </head>
 <body class="bg-[#0f172a] text-slate-200 min-h-screen selection:bg-cyan-500 selection:text-slate-900">
 
     <div class="max-w-4xl mx-auto px-6 py-12">
 
+        <!-- HEADER -->
         <header class="border-b border-slate-800 pb-8 mb-12">
             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                 <div>
@@ -46,138 +38,307 @@
                     </span>
                     <div class="text-xs mono">
                         <p class="text-slate-400">CURRENT STATUS</p>
-                        <p class="text-emerald-400 font-medium">Week 1 Complete</p>
+                        <p class="text-emerald-400 font-medium">Week 4 Complete</p>
                     </div>
                 </div>
             </div>
 
             <div class="flex gap-4 mt-6 text-sm mono text-slate-400">
-                <a href="https://github.com/ytsatyam" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">📁 GitHub</a>
+                <a href="https://github.com/ytsatyam" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">GitHub</a>
                 <span class="text-slate-700">•</span>
-                <a href="https://www.linkedin.com/in/satyam-shiv/" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">💼 LinkedIn</a>
+                <a href="https://www.linkedin.com/in/satyam-shiv/" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">LinkedIn</a>
             </div>
         </header>
 
+        <!-- STATS -->
         <section class="mb-16">
             <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4 mono">Active Focus & Stats</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
                 <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
                     <p class="text-xs text-slate-400 mono uppercase">Lab Focus</p>
-                    <p class="text-lg font-semibold text-white mt-1">PortSwigger, Juice Shop, DVWA</p>
-                    <p class="text-xs text-cyan-400 mono mt-2">Web Foundations & Burp Suite</p>
+                    <p class="text-lg font-semibold text-white mt-1">PortSwigger, DVWA, Juice Shop, VAmPI</p>
+                    <p class="text-xs text-cyan-400 mono mt-2">Auth, IDOR & Business Logic</p>
                 </div>
 
                 <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
                     <p class="text-xs text-slate-400 mono uppercase">Latest Milestone</p>
-                    <p class="text-lg font-semibold text-white mt-1">Week 1 Log Live</p>
+                    <p class="text-lg font-semibold text-white mt-1">Week 4 Log Live</p>
                     <p class="text-xs text-emerald-400 mono mt-2">Status: Review Submissions Below</p>
                 </div>
 
             </div>
         </section>
 
+        <!-- INTERNSHIP LOG -->
         <section class="mb-12">
             <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-8">
-                <h2 class="text-xl font-bold text-white mono">📢 Latest Internship Log</h2>
+                <h2 class="text-xl font-bold text-white mono">Internship Log</h2>
                 <span class="text-xs font-semibold mono px-2.5 py-1 rounded-full bg-cyan-950 text-cyan-400 border border-cyan-800/50">Active View</span>
             </div>
 
             <div class="space-y-4">
 
+                <!-- WEEK 4 -->
                 <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-
                     <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
                         <div class="flex items-center gap-3">
-                            <span>📅</span>
-                            <span>Week 1: Web Foundations, Burp Suite & Info Disclosure</span>
+                            <span>Week 4: Authorization, Authentication and Business Logic</span>
                         </div>
-                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs">
-                            ▼
-                        </span>
+                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs">▼</span>
                     </summary>
 
                     <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
                         <div>
-                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">🔬 Topics & Workflow Covered:</strong>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
                             <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                                <li>Explored standard <strong>VAPT testing workflows</strong> and ethical boundaries for legal infrastructure scoping.</li>
-                                <li>Mapped data transit behavior across the web layer—specifically tracing raw HTTP methods, parameter manipulation within headers, cookie properties, and response behavior codes.</li>
-                                <li>Tested internal differences between handling weak session validation (Authentication flaws) versus privilege escalation limits (Authorization design flaws).</li>
+                                <li>IDOR and broken access control — mapping object reference patterns and testing unauthorized object access across user sessions.</li>
+                                <li>Horizontal and vertical privilege escalation — distinguishing lateral access between same-role users versus escalation into higher-privilege functions.</li>
+                                <li>Authentication flaws, password reset logic weaknesses, and MFA concept review — identifying trust assumptions in credential flows.</li>
+                                <li>OAuth testing flow — tracing authorization code handling, redirect URI mismatches, and state parameter validation gaps.</li>
+                                <li>Business logic test case design — documenting workflow abuse scenarios and edge-case input chains that bypass intended application constraints.</li>
                             </ul>
                         </div>
 
                         <div>
-                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">🔬 Vulnerability Research & Target Analysis:</strong>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
                             <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                                <li><strong>Burp Suite Community Edition:</strong> Set up proxy listener routines, intercepted real-time request blocks, and used basic session replaying to parse application state parameters.</li>
-                                <li><strong>PortSwigger Web Academy:</strong> Completed targeted labs exposing information disclosure patterns leaking sensitive stack details.</li>
-                                <li><strong>OWASP Juice Shop:</strong> Successfully enumerated application paths to unlock hidden challenge mechanisms and access the Scoreboard tracking suite.</li>
-                                <li><strong>DVWA (Damn Vulnerable Web Application):</strong> Deployed brute-force string injections against authentication parameters, and successfully exploited multiple cross-site scripting (XSS) delivery contexts including **DOM-based**, **Reflected**, and **Stored** vectors.</li>
-                                <li><strong>SQL Injection (SQLi):</strong> Exploited vulnerable query structures to bypass authentication fields and forcefully enumerate systemic access to the administrative dashboard panel.</li>
+                                <li><strong>PortSwigger — Access Control:</strong> Exploited broken function-level access control and parameter-based access control bypasses across multiple lab scenarios.</li>
+                                <li><strong>PortSwigger — Authentication:</strong> Tested password brute-force protections, username enumeration via response timing, and flawed two-factor logic.</li>
+                                <li><strong>PortSwigger — OAuth Authentication:</strong> Traced authorization flows, identified implicit grant misconfigurations, and tested state parameter validation.</li>
+                                <li><strong>PortSwigger — Business Logic Vulnerabilities:</strong> Exploited flawed enforcement of application-level rules including insufficient workflow validation and trust boundary assumptions.</li>
+                                <li><strong>Juice Shop:</strong> Completed access-control challenge set including admin panel access and order manipulation tasks.</li>
+                                <li><strong>VAmPI:</strong> Performed authorization tasks against the deliberately vulnerable REST API, documenting IDOR and broken object-level access control findings.</li>
                             </ul>
                         </div>
 
                         <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">🎯 Weekly Challenge Objective:</strong>
+                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
                             <p class="text-xs text-slate-400 leading-relaxed">
-                                Intercepted a full login request routine natively in Burp, broke down tracking values inside headers, and compiled an attack surface observation layout highlighting easily leaked sensitive parameters.
+                                Performed an IDOR test in a controlled lab environment. Documented the vulnerable object reference, crafted the access request, confirmed unauthorized data exposure, and produced a professional finding with impact assessment and remediation guidance. Additionally compiled a business logic checklist covering workflow abuse scenarios identified across the week's lab work.
                             </p>
                         </div>
 
-                        <!--
-                            FIX: previously this was a single link to the GitHub repo's
-                            "tree/main/..." folder browser. On mobile, tapping into a PDF
-                            from that view opens GitHub's built-in preview widget, which has
-                            a known bug where it only renders page 1 (its lazy-load-on-scroll
-                            doesn't fire correctly on touch devices).
-
-                            Now each artifact links DIRECTLY to the file as it's actually
-                            published on the live ytsatyam.github.io site. That makes the
-                            phone's own browser (Safari / Chrome) open it with its native
-                            PDF reader, which renders every page correctly.
-                        -->
                         <div class="pt-2 border-t border-slate-800/60">
-                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">📦 Submission Artifacts</strong>
+                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%204/Weekly%20Challenge/IDOR%20Lab%20Report%20-%20Satyam.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">IDOR Lab Report</p>
+                                        <p class="text-xs text-slate-500 mono">Professional finding with remediation (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%204/Weekly%20Challenge/Authentication%20finding%20report%20%26%20business%20logic%20checklist-Satyam.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">Auth Finding & Business Logic Checklist</p>
+                                        <p class="text-xs text-slate-500 mono">Combined finding report (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- WEEK 3 -->
+                <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
+                        <div class="flex items-center gap-3">
+                            <span>Week 3: Browser-Side Testing — XSS, CSRF, DOM Issues and Clickjacking</span>
+                        </div>
+                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs">▼</span>
+                    </summary>
+
+                    <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>Reflected XSS, stored XSS, and DOM XSS — understanding how each variant reaches the browser and why context determines exploitability.</li>
+                                <li>HTML context, attribute context, and JavaScript context — mapping injection points to payload construction rules for each rendering environment.</li>
+                                <li>CSRF mechanics, SameSite cookie behavior, and anti-CSRF token validation — identifying conditions under which cross-origin state-changing requests succeed.</li>
+                                <li>Clickjacking and frame protection — testing X-Frame-Options and CSP frame-ancestors directives for UI redress vulnerabilities.</li>
+                                <li>CSP awareness and client-side testing notes — evaluating policy strictness and identifying bypass vectors in permissive configurations.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li><strong>PortSwigger — Cross-Site Scripting:</strong> Completed labs covering reflected, stored, and DOM-based XSS across HTML, attribute, and JavaScript sink contexts.</li>
+                                <li><strong>PortSwigger — DOM-Based Vulnerabilities:</strong> Traced tainted data flow from source to sink in document.write and innerHTML assignment scenarios.</li>
+                                <li><strong>PortSwigger — Cross-Site Request Forgery:</strong> Exploited missing and bypassed CSRF token validation, and tested SameSite cookie bypass conditions.</li>
+                                <li><strong>PortSwigger — Clickjacking:</strong> Crafted frame overlay attacks and confirmed bypass of incomplete frame-busting defenses.</li>
+                                <li><strong>Juice Shop:</strong> Completed XSS challenge tasks including persistent XSS via user-controlled fields.</li>
+                                <li><strong>DVWA:</strong> Exploited both reflected and stored XSS at low and medium security levels, documenting output encoding failures in each case.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
+                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
+                            <p class="text-xs text-slate-400 leading-relaxed">
+                                Created a structured browser-side finding report for a CSRF vulnerability identified in a lab application. Documented payload context, attack prerequisites, full request reproduction steps, impact on affected users, and a clear remediation recommendation covering token implementation and SameSite policy.
+                            </p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-800/60">
+                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%203/Weekly%20Challenge/VAPT%20CSRF%20Report%20-%20Satyam.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">VAPT CSRF Report</p>
+                                        <p class="text-xs text-slate-500 mono">Browser-side finding with payload context (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- WEEK 2 -->
+                <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
+                        <div class="flex items-center gap-3">
+                            <span>Week 2: Injection Testing — SQLi, Command Injection and SSTI</span>
+                        </div>
+                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs">▼</span>
+                    </summary>
+
+                    <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>SQL injection types and safe validation in labs — distinguishing in-band, inferential, and out-of-band SQLi and identifying injectable parameters through error analysis and behavioral differences.</li>
+                                <li>Union, boolean, and time-based blind testing logic — applying column-count enumeration and conditional inference techniques where direct output is unavailable.</li>
+                                <li>Command injection indicators — recognizing OS command concatenation patterns and testing shell metacharacter handling in user-controlled inputs passed to system functions.</li>
+                                <li>Server-side template injection detection — using probe payloads to identify template engines and confirm code execution versus output reflection.</li>
+                                <li>Input validation and output encoding difference — understanding how each defense operates at a different layer and why neither alone is sufficient.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li><strong>PortSwigger — SQL Injection:</strong> Completed labs covering WHERE clause bypasses, UNION-based data extraction, and blind boolean and time-based injection techniques.</li>
+                                <li><strong>PortSwigger — Command Injection:</strong> Exploited blind OS command injection using time delays and out-of-band output redirection to confirm execution.</li>
+                                <li><strong>PortSwigger — Server-Side Template Injection:</strong> Identified template engines via probe payload behavior and escalated to code execution in vulnerable Jinja2 and Freemarker contexts.</li>
+                                <li><strong>DVWA — SQLi:</strong> Exploited SQL injection at multiple security levels using both manual payloads and Burp Suite-assisted parameter manipulation.</li>
+                                <li><strong>Juice Shop:</strong> Completed injection challenge set including login bypass via SQLi and order-manipulation through parameter tampering.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
+                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
+                            <p class="text-xs text-slate-400 leading-relaxed">
+                                Identified a command injection weakness in a controlled lab application. Documented the vulnerable parameter, the crafted payload, the raw request structure, confirmed command execution output, impact assessment, and a remediation recommendation covering input sanitization and parameterized execution patterns.
+                            </p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-800/60">
+                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%202/Weekly%20Challenge/VAPT%20Command%20Injection%20Report%20-%20Satyam.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">VAPT Command Injection Report</p>
+                                        <p class="text-xs text-slate-500 mono">Injection finding with payload documentation (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <!-- WEEK 1 -->
+                <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
+                        <div class="flex items-center gap-3">
+                            <span>Week 1: Web Foundations, Burp Suite and Information Disclosure</span>
+                        </div>
+                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs">▼</span>
+                    </summary>
+
+                    <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>Explored standard VAPT testing workflows and ethical boundaries for legal infrastructure scoping.</li>
+                                <li>Mapped data transit behavior across the web layer — specifically tracing raw HTTP methods, parameter manipulation within headers, cookie properties, and response behavior codes.</li>
+                                <li>Tested internal differences between handling weak session validation (authentication flaws) versus privilege escalation limits (authorization design flaws).</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li><strong>Burp Suite Community Edition:</strong> Set up proxy listener routines, intercepted real-time request blocks, and used basic session replaying to parse application state parameters.</li>
+                                <li><strong>PortSwigger Web Academy:</strong> Completed targeted labs exposing information disclosure patterns leaking sensitive stack details.</li>
+                                <li><strong>OWASP Juice Shop:</strong> Successfully enumerated application paths to unlock hidden challenge mechanisms and access the Scoreboard tracking suite.</li>
+                                <li><strong>DVWA:</strong> Deployed brute-force string injections against authentication parameters and exploited DOM-based, reflected, and stored XSS vectors.</li>
+                                <li><strong>SQL Injection:</strong> Exploited vulnerable query structures to bypass authentication and enumerate access to the administrative dashboard.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
+                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
+                            <p class="text-xs text-slate-400 leading-relaxed">
+                                Intercepted a full login request routine in Burp Suite, broke down tracking values inside headers, and compiled an attack surface observation report highlighting easily leaked sensitive parameters.
+                            </p>
+                        </div>
+
+                        <div class="pt-2 border-t border-slate-800/60">
+                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
 
                                 <a href="https://ytsatyam.github.io/Submissions/Week%201/HTTP%20Notes/Week%201-%20Web%20Foundations%20-%20HTTP%2C%20Burp%20Suite%20and%20Information%20Disclosure.md"
                                    target="_blank" rel="noopener"
                                    class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                                    <span class="text-lg">📝</span>
                                     <div class="flex-1">
                                         <p class="text-sm font-medium text-slate-200">HTTP Notes</p>
                                         <p class="text-xs text-slate-500 mono">Burp Suite & disclosure write-up (.md)</p>
                                     </div>
-                                    <span class="text-slate-500 text-xs">↗</span>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
                                 </a>
 
                                 <a href="https://ytsatyam.github.io/Submissions/Week%201/Information%20disclosure%20report/Information%20Disclosure%20Vulnerability%20Report.pdf"
                                    target="_blank" rel="noopener"
                                    class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                                    <span class="text-lg">📑</span>
                                     <div class="flex-1">
                                         <p class="text-sm font-medium text-slate-200">Information Disclosure Report</p>
                                         <p class="text-xs text-slate-500 mono">Full vulnerability report (.pdf)</p>
                                     </div>
-                                    <span class="text-slate-500 text-xs">↗</span>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
                                 </a>
 
                                 <a href="https://ytsatyam.github.io/Submissions/Week%201/Weekly%20Challenge/weeklychallenge-1.pdf"
                                    target="_blank" rel="noopener"
                                    class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                                    <span class="text-lg">🎯</span>
                                     <div class="flex-1">
                                         <p class="text-sm font-medium text-slate-200">Weekly Challenge Writeup</p>
                                         <p class="text-xs text-slate-500 mono">Login request breakdown (.pdf)</p>
                                     </div>
-                                    <span class="text-slate-500 text-xs">↗</span>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
                                 </a>
 
                                 <details class="bg-slate-950/40 border border-slate-800 hover:border-cyan-800/60 rounded-lg transition-colors">
                                     <summary class="flex items-center gap-3 p-3 cursor-pointer select-none">
-                                        <span class="text-lg">🖼️</span>
                                         <div class="flex-1">
                                             <p class="text-sm font-medium text-slate-200">Burp Screenshots</p>
                                             <p class="text-xs text-slate-500 mono">8 proxy capture images (.png)</p>
@@ -215,9 +376,9 @@
                             </div>
 
                             <p class="text-xs text-slate-500 mt-3">
-                                Prefer browsing on GitHub instead?
+                                Prefer browsing on GitHub?
                                 <a href="https://github.com/ytsatyam/ytsatyam.github.io/tree/main/Submissions/Week%201" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">View raw folder ↗</a>
-                                <span class="block mt-0.5">(PDFs there may only show page 1 on mobile — use the buttons above instead.)</span>
+                                <span class="block mt-0.5">PDFs there may only show page 1 on mobile — use the links above instead.</span>
                             </p>
                         </div>
                     </div>
