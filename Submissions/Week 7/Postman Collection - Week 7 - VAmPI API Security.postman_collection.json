@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "c0872f81-1231-420d-bd7c-b1c6c2087328",
+    "name": "Week 7 - VAmPI API Security",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57020871",
+    "_collection_link": "https://go.postman.co/collection/57020871-c0872f81-1231-420d-bd7c-b1c6c2087328?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01 - Debug Endpoint",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "02 - Seed Database",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/createdb",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "createdb"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03 - Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "var jsonData = pm.response.json();",
+              "if (jsonData.auth_token) {",
+              "    pm.collectionVariables.set(\"jwt_token\", jsonData.auth_token);",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"name1\",\n  \"password\": \"pass1\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/users/v1/login",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "users",
+            "v1",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 - BOLA (View Admin Data)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/users/v1/admin",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "users",
+            "v1",
+            "admin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05 - BFLA (Delete User)",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{jwt_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    },
+    {
+      "key": "jwt_token",
+      "value": ""
+    }
+  ]
+}
