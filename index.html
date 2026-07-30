@@ -37,7 +37,7 @@
                     </span>
                     <div class="text-xs mono">
                         <p class="text-slate-400">CURRENT STATUS</p>
-                        <p class="text-emerald-400 font-medium">Week 6 Complete</p>
+                        <p class="text-emerald-400 font-medium">Week 7 Complete</p>
                     </div>
                 </div>
             </div>
@@ -54,12 +54,12 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
                     <p class="text-xs text-slate-400 mono uppercase">Lab Focus</p>
-                    <p class="text-lg font-semibold text-white mt-1">PortSwigger Advanced Track</p>
-                    <p class="text-xs text-cyan-400 mono mt-2">JWT, CORS, Deserialization & Race Conditions</p>
+                    <p class="text-lg font-semibold text-white mt-1">PortSwigger, VAmPI, crAPI, Juice Shop</p>
+                    <p class="text-xs text-cyan-400 mono mt-2">API Security & Authorization Testing</p>
                 </div>
                 <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
                     <p class="text-xs text-slate-400 mono uppercase">Latest Milestone</p>
-                    <p class="text-lg font-semibold text-white mt-1">Week 6 Log Live</p>
+                    <p class="text-lg font-semibold text-white mt-1">Week 7 Log Live</p>
                     <p class="text-xs text-emerald-400 mono mt-2">Status: Review Submissions Below</p>
                 </div>
             </div>
@@ -73,6 +73,88 @@
             </div>
 
             <div class="space-y-4">
+
+                <!-- WEEK 7 -->
+                <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
+                    <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
+                        <span>Week 7: API Security — REST, Tokens, Discovery and Authorization</span>
+                        <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
+                    </summary>
+                    <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li>REST API structure and JSON requests — mapping request/response patterns, understanding resource-based routing, and tracing how API parameters differ from traditional web application inputs.</li>
+                                <li>Bearer tokens, JWT usage, and session flow — analyzing how APIs authenticate requests, tracing token lifecycle from issuance to expiry, and identifying token handling weaknesses in API consumers.</li>
+                                <li>Endpoint discovery through UI, JavaScript, Swagger, and traffic — building endpoint inventories by crawling application traffic, reviewing bundled JS files, and parsing exposed OpenAPI/Swagger documentation.</li>
+                                <li>BOLA and BFLA testing — verifying object-level authorization by substituting identifiers across user sessions and testing function-level enforcement gaps that allow privilege abuse without ownership of the target resource.</li>
+                                <li>Rate limits, resource use, and test-case planning — identifying missing rate limiting on sensitive API operations and structuring API test cases around OWASP API Top 10 categories.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
+                            <ul class="list-disc pl-5 space-y-1 text-slate-300">
+                                <li><strong>PortSwigger — API Testing:</strong> Performed endpoint discovery using Burp's crawl and audit workflow, identified undocumented API endpoints, and exploited server-side parameter pollution in API inputs.</li>
+                                <li><strong>PortSwigger — GraphQL API Vulnerabilities:</strong> Exploited introspection to enumerate the full schema, identified alias-based rate limit bypass, and tested for BOLA via GraphQL query parameter substitution.</li>
+                                <li><strong>VAmPI:</strong> Built a complete Postman collection against the VAmPI REST API, systematically tested each endpoint for BOLA by substituting user identifiers, confirmed unauthorized data access, and documented the full authorization matrix.</li>
+                                <li><strong>crAPI:</strong> Explored the Completely Ridiculous API to identify mass assignment, BFLA on vehicle management endpoints, and excessive data exposure in API responses returning fields beyond what the UI consumed.</li>
+                                <li><strong>Juice Shop:</strong> Completed API-focused challenge tasks including accessing other users' baskets via BOLA and bypassing API-level rate limiting on sensitive operations.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
+                            <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
+                            <p class="text-xs text-slate-400 leading-relaxed">
+                                Identified and documented a Broken Object Level Authorization (BOLA) vulnerability in the VAmPI lab API. Built a structured endpoint inventory covering all discovered routes, HTTP methods, authentication requirements, and authorization behavior. Produced a professional API pentesting report detailing the vulnerable endpoint, the cross-user object access proof of concept, business impact, and remediation recommendations covering server-side authorization enforcement and object ownership validation. Submitted alongside the full Postman collection used during testing.
+                            </p>
+                        </div>
+                        <div class="pt-2 border-t border-slate-800/60">
+                            <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%207/Weekly%20Challenge/API%20Pentesting%20Report%20-%20Broken%20Object%20Level%20Authorization%20%28BOLA%29.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">API Pentesting Report — BOLA</p>
+                                        <p class="text-xs text-slate-500 mono">Authorization finding with remediation (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%207/endpoint%20inventory%20-%20Sheet1.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">Endpoint Inventory</p>
+                                        <p class="text-xs text-slate-500 mono">Full API route and auth matrix (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%207/Postman%20Collection%20-%20Week%207%20-%20VAmPI%20API%20Security.postman_collection.pdf"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">Postman Collection — VAmPI API Security</p>
+                                        <p class="text-xs text-slate-500 mono">Exported test collection (.pdf)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                                <a href="https://ytsatyam.github.io/Submissions/Week%207/Postman%20Collection%20-%20Week%207%20-%20VAmPI%20API%20Security.postman_collection.json"
+                                   target="_blank" rel="noopener"
+                                   class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
+                                    <div class="flex-1">
+                                        <p class="text-sm font-medium text-slate-200">Postman Collection — Raw JSON</p>
+                                        <p class="text-xs text-slate-500 mono">Importable collection file (.json)</p>
+                                    </div>
+                                    <span class="text-slate-500 text-xs shrink-0">↗</span>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </details>
 
                 <!-- WEEK 6 -->
                 <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
