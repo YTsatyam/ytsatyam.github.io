@@ -1,494 +1,252 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>satyamshiv | Cybersecurity & VAPT Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .mono { font-family: 'JetBrains Mono', monospace; }
-        summary::-webkit-details-marker { display: none; }
-        summary { list-style: none; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Satyam Shiv â€“ AI agent engineer</title>
+<meta name="claude:search" content="Portfolio of Satyam Shiv, a BCA student in Delhi who builds AI agents and has trained in penetration testing. Designed like an observability trace: animated span bars, a clickable agent demo console, expandable project results, experience timeline, skills and contact. Mobile first, light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;800&family=Geist+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7F9;--pn:#FFFFFF;--ink:#11151C;--mu:#586273;--ln:#DFE3EA;--vi:#5B3FFF;--cy:#0A7FBF;--am:#B36A00;--pk:#C21E6B;--ok:#15803D;--grid:rgba(17,21,28,.07);
+--f:"Geist","Segoe UI",system-ui,-apple-system,sans-serif;--m:"Geist Mono",ui-monospace,Consolas,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0E13;--pn:#131822;--ink:#E8EDF4;--mu:#8F9BAD;--ln:#242B38;--vi:#A394FF;--cy:#4CC9F0;--am:#FFB547;--pk:#FF6FA8;--ok:#3DDC97;--grid:rgba(232,237,244,.06);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B0E13;--pn:#131822;--ink:#E8EDF4;--mu:#8F9BAD;--ln:#242B38;--vi:#A394FF;--cy:#4CC9F0;--am:#FFB547;--pk:#FF6FA8;--ok:#3DDC97;--grid:rgba(232,237,244,.06);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--vi);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+#bar{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--vi),var(--cy));transform:scaleX(0);transform-origin:0 50%;z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:58px;gap:12px}
+.lg{font:600 15px var(--m);text-decoration:none}
+.lg b{color:var(--vi);margin-right:8px}
+.hr{display:flex;align-items:center;gap:10px}
+nav{display:none;gap:22px;font-size:15px;font-weight:500;margin-right:10px}
+nav a{text-decoration:none;color:var(--mu)}nav a:hover{color:var(--ink)}
+#th{width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:var(--pn);color:var(--ink);font-size:17px;cursor:pointer}
+.sm{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;text-decoration:none}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bg i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;will-change:transform;animation:fl 26s ease-in-out infinite alternate}
+.o1{top:-30vmax;left:-25vmax;background:radial-gradient(circle,color-mix(in srgb,var(--vi) 15%,transparent),transparent 62%)}
+.o2{top:20vh;right:-35vmax;background:radial-gradient(circle,color-mix(in srgb,var(--cy) 11%,transparent),transparent 62%);animation-duration:32s;animation-delay:-8s}
+.o3{bottom:-40vmax;left:5vw;background:radial-gradient(circle,color-mix(in srgb,var(--pk) 15%,transparent),transparent 62%);animation-duration:38s}
+@keyframes fl{to{transform:translate(8vmax,6vmax) scale(1.12)}}
+@media (hover:hover){.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(440px circle at var(--mx,72%) var(--my,34%),color-mix(in srgb,var(--vi) 28%,transparent),transparent 70%)}}
+@media (hover:none){.bg i{animation:none}}
+.hero .w{z-index:1}
+.hero{position:relative;padding:22px 0 30px}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.hero .w{position:relative;display:grid;gap:30px}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--ln);border-radius:99px;background:var(--pn);font:500 13px var(--m);color:var(--mu)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pu 2s infinite}
+@keyframes pu{50%{opacity:.3}}
+.who{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:18px 0 12px}.who b{font:700 21px var(--f);letter-spacing:-.02em}.who span{font:500 13px var(--m);color:var(--mu);padding-left:14px;border-left:2px solid var(--vi)}
+h1{font:800 clamp(36px,9.6vw,84px)/1.04 var(--f);letter-spacing:-.04em;margin:0 0 18px;text-wrap:balance}
+@media (min-width:900px){h1{font-size:clamp(44px,4.5vw,62px)}}
+h1 .g{background:linear-gradient(95deg,var(--vi),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mu);font-size:16.5px;max-width:46ch;margin:0 0 22px}.hero .bt{flex-wrap:nowrap}.hero .bt .btn{flex:1 1 0;padding:0 12px}.bd a,.lg{display:inline-flex;align-items:center;min-height:44px}.ct a.em{padding:10px 0}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;font:700 16px var(--f);text-decoration:none;border:1px solid var(--ln);background:var(--pn);color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--vi)}
+.btn.p{background:var(--vi);border-color:var(--vi);color:var(--bg)}
+.tr{background:var(--pn);border:1px solid var(--ln);border-radius:16px;overflow:hidden;font:500 12px var(--m)}
+.tr h2{margin:0;padding:12px 16px;border-bottom:1px solid var(--ln);font:600 12px var(--m);color:var(--mu);display:flex;justify-content:space-between}
+.tr .rs{padding:14px 16px 6px}
+.rw{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;margin-bottom:10px}
+.rw span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mu)}
+.bar{position:relative;height:14px;border-radius:5px;background:color-mix(in srgb,var(--ln) 55%,transparent)}
+.bar i{position:absolute;top:0;bottom:0;left:var(--l);width:var(--w);border-radius:5px;background:var(--c);transform-origin:0 50%;transform:scaleX(0);animation:gr 7s var(--d) infinite}
+@keyframes gr{0%,4%{transform:scaleX(0);opacity:1}20%,86%{transform:scaleX(1);opacity:1}96%,100%{transform:scaleX(1);opacity:0}}
+.tr footer{display:flex;justify-content:space-between;padding:10px 16px 14px;color:var(--ok);font-weight:600;background:none;border:0;margin:0}
+.pf{border-block:1px solid var(--ln);background:var(--pn)}
+.pf .w{display:grid;grid-template-columns:1fr 1fr}
+.pf .w>div{padding:26px 8px 24px 0}
+.pf b{display:block;font:800 clamp(34px,8vw,58px)/1 var(--f);letter-spacing:-.04em}
+.pf span{display:block;color:var(--mu);font-size:14px;line-height:1.35;margin-top:6px;max-width:19ch}
+section{padding:72px 0 0}
+h2.h{font:800 clamp(30px,7vw,48px)/1.05 var(--f);letter-spacing:-.035em;margin:0 0 10px}
+.in{color:var(--mu);margin:0 0 28px;max-width:54ch}
+.con{background:#0A0D12;color:#D5DAE6;border:1px solid #232A38;border-radius:16px;overflow:hidden;font:400 14px/1.65 var(--m)}
+.con h3{margin:0;padding:12px 16px;border-bottom:1px solid #232A38;font:600 12.5px var(--m);color:#8892A6;display:flex;justify-content:space-between;align-items:center}
+.con h3 b{color:#3DDC97;font-weight:600}
+#out{padding:16px;min-height:310px;word-break:break-word}
+#out div{margin-bottom:12px}
+.u{color:#A394FF;font-weight:600}.t{color:#FFB547;font-weight:600}.ok{color:#3DDC97}
+.ch{display:grid;gap:8px;padding:0 16px 16px}
+.ch button{min-height:46px;text-align:left;padding:0 14px;font:600 13.5px var(--m);background:#131925;color:#D5DAE6;border:1px solid #2A3345;border-radius:10px;cursor:pointer;transition:border-color .2s,background .2s}
+.ch button:hover{border-color:#A394FF;background:#19202F}
+details.sp{border:1px solid var(--ln);border-radius:16px;background:var(--pn);margin-bottom:12px;overflow:hidden}
+details.sp[open]{border-color:var(--c)}
+summary{list-style:none;display:flex;align-items:center;gap:12px;padding:18px;cursor:pointer;min-height:64px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"";flex:none;width:12px;height:12px;border-radius:4px;background:var(--c)}
+summary h3{flex:1;margin:0;font:700 clamp(17px,4.6vw,22px)/1.25 var(--f);letter-spacing:-.02em}
+summary em{font:600 13px var(--m);font-style:normal;color:var(--c);white-space:nowrap}
+summary:after{content:"+";font:400 24px/1 var(--m);color:var(--mu);transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+.bd{padding:0 18px 20px 42px}
+.bd p{margin:0 0 14px;color:var(--mu)}
+.tg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tg span,.ix span{font:500 13px var(--m);padding:5px 11px;border:1px solid var(--ln);border-radius:8px;color:var(--mu)}
+.bd a{font-weight:700;color:var(--c);text-decoration:none}
+.tl{position:relative;padding-left:28px}
+.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--ln)}
+.tl:after{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--vi),var(--cy));transform:scaleY(var(--p,0));transform-origin:0 0}
+.ev{position:relative;padding-bottom:34px}
+.ev:before{content:"";position:absolute;left:-28px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--c)}
+.ev time{font:600 13px var(--m);color:var(--c)}
+.ev h3{font:700 21px/1.25 var(--f);letter-spacing:-.02em;margin:4px 0 2px}
+.ev .o{margin:0 0 10px;color:var(--mu);font-weight:500}
+.ev ul{margin:0;padding-left:18px;max-width:62ch}.ev li{margin:5px 0}
+.ix{display:grid;gap:14px}
+.ix div{padding:20px;border:1px solid var(--ln);border-radius:16px;background:var(--pn)}
+.ix h3{font:600 13px var(--m);color:var(--c);margin:0 0 12px}
+.ix p{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.ix span{color:var(--ink);border-color:color-mix(in srgb,var(--c) 40%,var(--ln))}
+.ct{margin-top:80px;padding-top:56px;padding-bottom:8px;position:relative}.ct:before{content:"";position:absolute;top:0;left:20px;right:20px;border-top:1px solid var(--ln)}
+.ct h2{font:800 clamp(34px,9.4vw,92px)/1 var(--f);letter-spacing:-.045em;margin:0 0 22px}
+.ct a.em{display:block;font:700 clamp(19px,5.6vw,40px)/1.2 var(--f);letter-spacing:-.02em;color:var(--vi);text-decoration:none;word-break:break-all;margin-bottom:26px}
+.ct .bt .btn{flex:1 1 150px}
+footer.f{padding:34px 0 40px;color:var(--mu);font:500 13px var(--m)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+.mas{display:block;width:var(--s,96px);height:var(--s,96px);overflow:visible}
+.mas .fl{animation:fy 4s ease-in-out infinite alternate}
+@keyframes fy{to{transform:translateY(-4px)}}
+.mas .eyes{transition:transform .12s}
+.mas .ey{transform-box:fill-box;transform-origin:center;animation:bk 5s infinite}
+@keyframes bk{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.mas .rg{opacity:0;transform-origin:50px 50px;transition:opacity .3s}
+.mas[data-s=think] .rg{opacity:1;animation:sp 1.4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.mas .bd{transform-origin:50px 50px}
+.mas[data-s=talk] .bd{animation:pl .5s ease-in-out infinite alternate}
+@keyframes pl{to{transform:scale(1.05)}}
+.mas .an{fill:var(--am);transition:fill .3s}.mas[data-s=talk] .an{fill:#3DDC97}
+.trw{position:relative;padding-top:54px}.hm{position:absolute;right:12px;top:0;z-index:3;--s:56px}
+.abt{display:grid;gap:36px;align-items:center}
+.phw{position:relative;isolation:isolate;width:min(100%,290px)}
+@media (max-width:899px){.phw{margin:0 auto;transform:translateX(-8px)}}
+.phw:before{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--vi);border-radius:24px;z-index:-1}
+.ph{aspect-ratio:1;border-radius:24px;overflow:hidden;border:1px solid var(--ln);background:var(--pn)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.abt p{font-size:19px;color:var(--mu);max-width:50ch;margin:0 0 14px}
+.cm{display:flex;align-items:center;gap:10px}
+@media (min-width:900px){
+ .sub{font-size:18px}.hero .bt{flex-wrap:wrap}.hero .bt .btn{flex:0 0 auto;padding:0 24px}.trw{padding-top:0}.hm{right:24px;top:-72px;--s:84px}.abt{grid-template-columns:290px 1fr;gap:72px}
+ nav{display:flex}.w{padding:0 32px}
+ .hero{padding:72px 0 80px}.hero .w{grid-template-columns:1.05fr 1fr;align-items:center;gap:56px}
+ .rw{grid-template-columns:120px 1fr}.tr{font-size:13px}
+ .pf .w{grid-template-columns:repeat(4,1fr)}.pf .w>div{padding:36px 16px 34px 0}
+ section{padding-top:112px}
+ .ch{grid-template-columns:1fr 1fr}
+ .ix{grid-template-columns:repeat(3,1fr)}
+ summary{padding:22px 26px}.bd{padding:0 26px 26px 50px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bar i{transform:none}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media(max-width:700px){.hero .bt{flex-wrap:wrap}.hero .bt .btn{flex:1 1 auto;min-width:120px}}
+</style>
 </head>
-<body class="bg-[#0f172a] text-slate-200 min-h-screen selection:bg-cyan-500 selection:text-slate-900">
-<div class="max-w-4xl mx-auto px-6 py-12">
+<body>
+<div id="bar"></div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="mg" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#B7AEFF"/><stop offset=".55" stop-color="#6F58FF"/><stop offset="1" stop-color="#2A9BD8"/></radialGradient><linearGradient id="mg2"><stop offset="0" stop-color="#A394FF"/><stop offset="1" stop-color="#4CC9F0"/></linearGradient></defs></svg>
+<div class="bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div>
+<header><div class="w"><a class="lg" href="#top"><b>&gt;</b> satyam.shiv</a>
+<div class="hr"><nav aria-label="Sections"><a href="#about">About</a><a href="#agent">Agent</a><a href="#work">Projects</a><a href="#path">Experience</a><a href="#stack">Skills</a><a href="resume.pdf" target="_blank" rel="noopener">Resume</a><a href="security/">Security Portfolio</a></nav><button id="th" aria-label="Switch light and dark theme">â—</button><a class="sm" href="mailto:satyamjims@gmail.com">Email</a></div></div></header>
+<main id="top">
+<div class="hero"><div class="w">
+  <div>
+    <span class="pill"><i></i>Open to AI engineering internships</span>
+    <p class="who"><b>Satyam Shiv</b><span>Final-year BCA, Delhi</span></p>
+    <h1>I build AI agents.<br><span class="g">Then I try to break them.</span></h1>
+    <p class="sub">Agents that pick tools, query data and answer support questions, tested on fixed question sets. A security internship taught me how systems fail, so I try to break mine first.</p>
+    <div class="bt"><a class="btn p" href="#agent">Ask my agent</a><a class="btn" href="#work">See projects</a><a class="btn" href="resume.pdf" download="Satyam_Shiv_Resume.pdf">Download resume</a></div>
+  </div>
+  <div class="trw"><svg class="mas hm" viewBox="0 0 100 100" data-s="idle" aria-hidden="true"><g class="fl"><circle class="rg" cx="50" cy="50" r="48" fill="none" stroke="url(#mg2)" stroke-width="2.5" stroke-dasharray="14 10" stroke-linecap="round"/><g class="bd"><circle cx="50" cy="52" r="40" fill="url(#mg)"/><ellipse cx="38" cy="30" rx="16" ry="8" fill="#fff" opacity=".25" transform="rotate(-25 38 30)"/><rect x="20" y="38" width="60" height="32" rx="16" fill="#0B0E13"/><g class="eyes"><ellipse class="ey" cx="38" cy="54" rx="5" ry="7" fill="#7DE3FF"/><ellipse class="ey" cx="62" cy="54" rx="5" ry="7" fill="#7DE3FF"/></g></g><line x1="50" y1="12" x2="50" y2="5" stroke="var(--mu)" stroke-width="2"/><circle class="an" cx="50" cy="4" r="4"/></g></svg><div class="tr" aria-label="Animated trace of an agent run"><h2><span>agent.run</span><span>5 spans</span></h2><div class="rs">
+    <div class="rw"><span>plan</span><div class="bar"><i style="--l:0%;--w:16%;--c:var(--vi);--d:0s"></i></div></div>
+    <div class="rw"><span>search_tool</span><div class="bar"><i style="--l:12%;--w:34%;--c:var(--cy);--d:.25s"></i></div></div>
+    <div class="rw"><span>query_sql</span><div class="bar"><i style="--l:42%;--w:38%;--c:var(--am);--d:.5s"></i></div></div>
+    <div class="rw"><span>guardrail</span><div class="bar"><i style="--l:74%;--w:16%;--c:var(--pk);--d:.75s"></i></div></div>
+    <div class="rw"><span>route_model</span><div class="bar"><i style="--l:86%;--w:14%;--c:var(--vi);--d:1s"></i></div></div></div>
+    <footer><span>tool choice 15/15</span><span>sql 30/30</span></footer></div></div>
+</div></div>
+<div class="pf"><div class="w" id="st">
+  <div><b data-n="15" data-s="/15">0</b><span>correct tool choices, MCP agent</span></div>
+  <div><b data-n="30" data-s="/30">0</b><span>questions answered, text-to-SQL</span></div>
+  <div><b data-n="40" data-s="+">0</b><span>students on the team I lead</span></div>
+  <div><b data-n="3" data-s="">0</b><span>months of security internship training</span></div>
+</div></div>
 
-    <!-- HEADER -->
-    <header class="border-b border-slate-800 pb-8 mb-12">
-        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-            <div>
-                <h1 class="text-3xl font-bold tracking-tight text-white mono">satyamshiv<span class="text-cyan-400">:_</span></h1>
-                <p class="text-slate-400 mt-2 text-lg">BCA Student & Security Researcher focusing on Offensive Security & VAPT.</p>
-            </div>
-            <div class="bg-slate-900/80 border border-slate-800 rounded-lg p-3 flex items-center gap-3 self-start md:self-center">
-                <span class="relative flex h-3 w-3">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
-                </span>
-                <div class="text-xs mono">
-                    <p class="text-slate-400">CURRENT STATUS</p>
-                    <p class="text-emerald-400 font-medium">Week 12 Complete</p>
-                </div>
-            </div>
-        </div>
-        <div class="flex gap-4 mt-6 text-sm mono text-slate-400">
-            <a href="https://github.com/ytsatyam" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">GitHub</a>
-            <span class="text-slate-700">•</span>
-            <a href="https://www.linkedin.com/in/satyam-shiv/" target="_blank" rel="noopener" class="hover:text-cyan-400 transition-colors">LinkedIn</a>
-        </div>
-    </header>
+<div class="w"><section id="about"><div class="abt"><div class="phw rv"><div class="ph"><img src="data:image/jpeg;base64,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" alt="Satyam Shiv" width="290" height="290"></div></div><div class="rv"><h2 class="h">I learned to break software first. Now I build it.</h2><p>Iâ€™m a final-year BCA student at JIMS Vasant Kunj in Delhi. Security came first: a one-month internship, then three months at Comply Strike learning VAPT through hands-on labs and building my own security tools.</p><p>That changed how I build. Every agent I write gets a fixed test set and a few attacks before I call it done, because â€œit worked when I tried itâ€ isnâ€™t a result.</p><p>Iâ€™m also Vice President of E-Cell JIMS. Leading about 40 students is its own kind of stress test. Next I want an AI engineering internship where the agents have to be right.</p></div></div></section></div>
 
-    <!-- STATS -->
-    <section class="mb-16">
-        <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4 mono">Active Focus & Stats</h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
-                <p class="text-xs text-slate-400 mono uppercase">Lab Focus</p>
-                <p class="text-lg font-semibold text-white mt-1">PortSwigger, VAmPI, crAPI, Juice Shop</p>
-                <p class="text-xs text-cyan-400 mono mt-2">API Security & Authorization Testing</p>
-            </div>
-            <div class="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5">
-                <p class="text-xs text-slate-400 mono uppercase">Roadmap Progress</p>
-                <p class="text-lg font-semibold text-white mt-1">Week 12 of 12</p>
-                <p class="text-xs text-emerald-400 mono mt-2">All phases complete — Final assessment delivered</p>
-            </div>
-        </div>
-    </section>
+<div class="w"><section id="agent">
+  <h2 class="h rv">Donâ€™t take my word. Ask the agent.</h2>
+  <p class="in rv">This demo is scripted, but the flow is the one my real agents follow: choose a tool, call it, answer from the result. Pick a question.</p>
+  <div class="con rv" aria-live="polite"><h3><span class="cm"><svg class="mas " style="--s:30px" viewBox="0 0 100 100" data-s="idle" aria-hidden="true"><g class="fl"><circle class="rg" cx="50" cy="50" r="48" fill="none" stroke="url(#mg2)" stroke-width="2.5" stroke-dasharray="14 10" stroke-linecap="round"/><g class="bd"><circle cx="50" cy="52" r="40" fill="url(#mg)"/><ellipse cx="38" cy="30" rx="16" ry="8" fill="#fff" opacity=".25" transform="rotate(-25 38 30)"/><rect x="20" y="38" width="60" height="32" rx="16" fill="#0B0E13"/><g class="eyes"><ellipse class="ey" cx="38" cy="54" rx="5" ry="7" fill="#7DE3FF"/><ellipse class="ey" cx="62" cy="54" rx="5" ry="7" fill="#7DE3FF"/></g></g><line x1="50" y1="12" x2="50" y2="5" stroke="var(--mu)" stroke-width="2"/><circle class="an" cx="50" cy="4" r="4"/></g></svg>ask-about-satyam</span><b>agent online</b></h3><div id="out"></div><div class="ch" id="ch"></div></div>
+</section></div>
 
-    <!-- INTERNSHIP LOG -->
-    <section class="mb-12">
-        <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-8">
-            <h2 class="text-xl font-bold text-white mono">Internship Log</h2>
-            <span class="text-xs font-semibold mono px-2.5 py-1 rounded-full bg-cyan-950 text-cyan-400 border border-cyan-800/50">12-Week Track</span>
-        </div>
-        <div class="space-y-4">
+<div class="w"><section id="work">
+  <h2 class="h rv">Projects</h2>
+  <p class="in rv">Tap a project to open it. Where thereâ€™s a score, it comes from a fixed test set I wrote, not a one-off demo.</p>
+  <details class="sp rv" open style="--c:var(--vi)"><summary><h3>MCP tool-using agent</h3><em>15/15</em></summary><div class="bd"><p>Picks the right tool for each task through the Model Context Protocol and runs inside Claude Desktop. Scored on a 15-task set.</p><div class="tg"><span>Python</span><span>MCP</span><span>Gemini</span></div><a href="https://github.com/YTsatyam/llm-agent-projects" target="_blank" rel="noopener">View code</a></div></details>
+  <details class="sp rv" style="--c:var(--am)"><summary><h3>Text-to-SQL agent with guardrails</h3><em>30/30</em></summary><div class="bd"><p>Turns plain-English questions into SQL and blocks unsafe queries. Scored 19 of 20 on a harder set, and I ran attack tests against the guardrails.</p><div class="tg"><span>Python</span><span>SQL</span><span>Guardrails</span></div><a href="https://github.com/YTsatyam/llm-agent-projects" target="_blank" rel="noopener">View code</a></div></details>
+  <details class="sp rv" style="--c:var(--ok)"><summary><h3>Helpdesk agent</h3><em>RAG + MCP</em></summary><div class="bd"><p>HR and IT helpdesk agent that answers policy questions with source citations (RAG over pgvector), looks up employee data and files tickets through an MCP server on Postgres, and blocks prompt injection and redacts PII in its answers.</p><div class="tg"><span>Python</span><span>LLM agent</span><span>RAG</span><span>MCP</span><span>PostgreSQL</span></div><a href="https://github.com/YTsatyam/helpdesk-agent" target="_blank" rel="noopener">View code</a></div></details>
+  <details class="sp rv" style="--c:var(--cy)"><summary><h3>LLM router</h3><em>1 client</em></summary><div class="bd"><p>Sends each prompt to the model that suits it, balancing answer quality, speed and cost behind one shared client.</p><div class="tg"><span>Python</span><span>Gemini</span><span>Routing</span></div><a href="https://github.com/YTsatyam/llm-agent-projects" target="_blank" rel="noopener">View code</a></div></details>
+  <details class="sp rv" style="--c:var(--pk)"><summary><h3>TokenX &amp; CORS Sentinel</h3><em>Chrome MV3</em></summary><div class="bd"><p>Chrome extension that analyses JWTs live and tests for CORS misconfigurations while you browse. My final deliverable at Comply Strike.</p><div class="tg"><span>JavaScript</span><span>JWT</span><span>CORS</span></div><a href="https://ytsatyam.github.io" target="_blank" rel="noopener">Security portfolio</a></div></details>
+</section></div>
 
-        <!-- WEEK 12 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <div class="flex items-center gap-3">
-                    <span>Week 12: Reporting, Final Mock Assessment and Certificate Review</span>
-                </div>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>Professional report structure — organizing executive summary, scope definition, finding titles, severity ratings, evidence, reproduction steps, and remediation into a client-readable format.</li>
-                        <li>Executive summary and scope — communicating the assessment boundary, methodology, and key findings to both technical and non-technical readers.</li>
-                        <li>Finding title, severity, impact, and evidence — writing findings that stand alone with CVSS scoring, realistic impact statements, and lab-sourced proof.</li>
-                        <li>Reproduction steps — documenting numbered, tool-agnostic steps that allow a reviewer to independently confirm each finding in the same lab environment.</li>
-                        <li>Remediation and retest notes — writing specific, actionable fix guidance rather than generic advice, and documenting how retest verification would be performed.</li>
-                        <li>Presentation discipline — structuring a 10-minute walkthrough that covers scope, methodology, findings, and key learning outcomes clearly under time pressure.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Targets</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>Web:</strong> OWASP Juice Shop, DVWA, or PortSwigger lab set — drawing on findings documented across Weeks 1 through 6.</li>
-                        <li><strong>API:</strong> crAPI or VAmPI — applying the authorization testing and endpoint mapping workflow established in Weeks 7 and 8.</li>
-                        <li><strong>Network:</strong> Metasploitable 2 — using enumeration and CVE validation methods from Weeks 9 through 11.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Final Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Complete the final mock VAPT assessment covering one web target, one API target, and one network target. Produce a single combined report with at least 6 valid findings covering injection, access control, authentication, API authorization, network misconfiguration, and information disclosure. Deliver a 10-minute walkthrough presentation to the mentor panel.</p>
-                </div>
-            </div>
-        </details>
+<div class="w"><section id="path">
+  <h2 class="h rv">Experience</h2>
+  <p class="in rv">Security training first, then agents, with a team to lead along the way.</p>
+  <div class="tl" id="tl">
+    <div class="ev rv" style="--c:var(--vi)"><time>Jul 2026 to now</time><h3>Vice President, E-Cell JIMS</h3><p class="o">JIMS Vasant Kunj</p><ul><li>Lead about 40 students across six departments.</li><li>Ran recruitment end to end: about 100 applicants, interviews, practical tasks, about 20 selected.</li><li>Run a monthly event and guest lecture, plus two flagship events a year.</li></ul></div>
+    <div class="ev rv" style="--c:var(--pk)"><time>Jun to Sep 2026</time><h3>Cybersecurity Intern, Comply Strike LLP</h3><p class="o">Remote, VAPT training and tool-building</p><ul><li>Learned VAPT hands-on through training labs: GraphQL testing in Burp Suite, an attack-surface map of crAPI, insecure deserialization on Laravel.</li><li>Wrote a Python recon framework and built TokenX &amp; CORS Sentinel.</li></ul></div>
+    <div class="ev rv" style="--c:var(--cy)"><time>Sep 2024 to Jun 2026</time><h3>Social Media and Senior Executive, E-Cell JIMS</h3><p class="o">JIMS Vasant Kunj</p><ul><li>Led social media for the India @2047 national conference, about 100 participants.</li><li>Helped run Innofest and the Catalyst Conversation guest lectures.</li></ul></div>
+    <div class="ev rv" style="--c:var(--am)"><time>Jul 2025</time><h3>Cybersecurity Intern, Secure Strike</h3><p class="o">One month</p><ul><li>First security internship, in my first year of BCA.</li></ul></div>
+  </div>
+</section></div>
 
-        <!-- WEEK 11 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 11: Vulnerability Validation, CVE Review and CVSS</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>CVE research workflow — locating CVE entries, reading NVD advisories, and cross-referencing with exploit databases to understand scope, affected versions, and patch status.</li>
-                        <li>Exploit verification ethics — understanding the distinction between confirming a vulnerability exists in a lab versus actively exploiting it, and documenting only what is reproducible within authorized scope.</li>
-                        <li>Default credentials in lab systems — identifying services running with unchanged factory credentials and testing authentication bypass in controlled Metasploitable environments.</li>
-                        <li>Weak service configuration — reviewing misconfigured services for anonymous access, cleartext protocols, and unnecessary exposure on lab VMs.</li>
-                        <li>Risk rating and CVSS 3.1 — applying the CVSS base metric groups (attack vector, complexity, privileges required, user interaction, scope, impact) to produce defensible severity scores for documented findings.</li>
-                        <li>Evidence, impact, and remediation writing — producing findings that pair lab-sourced screenshots with realistic business impact statements and specific, version-aware remediation guidance.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>Metasploitable 2 — Selected Services:</strong> Validating CVE-identified vulnerabilities against specific services on the Metasploitable VM, confirming exploitability within lab scope without moving to production systems.</li>
-                        <li><strong>TryHackMe Guided Rooms:</strong> Working through structured vulnerability validation rooms covering CVE research, safe exploitation, and finding documentation under mentor-approved conditions.</li>
-                        <li><strong>Local Vulnerable VM Practice:</strong> Running CVSS scoring exercises against documented findings from lab work, calculating base scores, and comparing against NVD reference scores to calibrate severity judgment.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Validate one known lab vulnerability — locate its CVE entry, reproduce the issue in the authorized lab, document the finding with full CVSS 3.1 scoring including vector string and severity justification, and write a remediation recommendation referencing the official patch or configuration fix.</p>
-                </div>
-            </div>
-        </details>
+<div class="w"><section id="stack">
+  <h2 class="h rv">Skills</h2>
+  <p class="in rv">Colors match the span types in the trace above.</p>
+  <div class="ix rv">
+    <div style="--c:var(--vi)"><h3>build</h3><p><span>LLM agents</span><span>Tool use</span><span>MCP</span><span>Text-to-SQL</span><span>Model routing</span><span>NLTK</span><span>spaCy</span></p></div>
+    <div style="--c:var(--pk)"><h3>break</h3><p><span>VAPT fundamentals</span><span>Burp Suite</span><span>API security</span><span>GraphQL</span><span>Web app pentesting</span><span>Recon automation</span></p></div>
+    <div style="--c:var(--cy)"><h3>proof</h3><p><span>TryHackMe Web Application Pentesting</span><span>BCA 2024 to 2027, JIMS, GGSIPU</span></p></div>
+  </div>
+</section></div>
 
-        <!-- WEEK 10 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 10: Network Enumeration and Service Review</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>Nmap discovery, version detection, and OS hints — using host discovery sweeps, version probing (-sV), and OS fingerprinting (-O) flags within lab-only scope to build a service inventory.</li>
-                        <li>TCP and UDP scan planning — understanding the difference between full TCP connect scans, SYN stealth scans, and UDP scans, and selecting the appropriate scan type for the lab target without generating uncontrolled traffic.</li>
-                        <li>Banner grabbing — manually capturing service banners via Netcat and automated banner extraction via Nmap scripts to identify software versions and configuration details.</li>
-                        <li>SMB enumeration — using Nmap NSE scripts and enum4linux to enumerate shares, users, and OS details from SMB services running on lab VMs within authorized scope.</li>
-                        <li>FTP and SSH review — testing for anonymous FTP access, reviewing SSH version and cipher support, and documenting insecure configurations observed on lab targets.</li>
-                        <li>Web server review with lab-only tools — identifying server headers, directory listings, default pages, and version information exposed by HTTP services on enumerated lab hosts.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>Metasploitable 2:</strong> Running structured Nmap scans against the Metasploitable VM to enumerate open ports, service versions, and OS fingerprint, and documenting each discovered service with risk context.</li>
-                        <li><strong>OWASP Broken Web Apps:</strong> Identifying web server configuration weaknesses through header inspection and directory enumeration on the OWASP BWA VM.</li>
-                        <li><strong>TryHackMe Network Rooms:</strong> Completing network-focused rooms covering structured enumeration methodology and documenting findings in a consistent format.</li>
-                        <li><strong>HTB Academy Network Modules:</strong> Working through academy modules on network enumeration, banner analysis, and service-level risk assessment within the approved HTB Academy environment.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Enumerate Metasploitable 2 fully without moving outside the lab boundary. Document every discovered service with its port, protocol, version, observed banner, potential risk, and a specific remediation recommendation. Produce a structured network enumeration report and a service risk summary table without using any external targets.</p>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 9 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 9: Network VAPT Fundamentals</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>OSI and TCP/IP model — tracing how data moves through the network stack layer by layer, and understanding where different protocol weaknesses appear relative to the OSI model in a VAPT context.</li>
-                        <li>DNS, HTTP, HTTPS, FTP, SSH, SMB, SMTP, and RDP — reviewing the purpose, default port, protocol behavior, and common security weaknesses associated with each service as they appear in network assessments.</li>
-                        <li>Ports, services, and banners — understanding the relationship between port numbers and services, reading banner information to identify software and version, and interpreting open/closed/filtered port states.</li>
-                        <li>Private IP ranges, NAT, and firewall behavior — identifying RFC 1918 address space, understanding how NAT affects external reachability, and recognizing how firewall rules influence scan results during authorized enumeration.</li>
-                        <li>Wireshark packet review — capturing and filtering live traffic in a local lab, reading packet structure at multiple protocol layers, and identifying cleartext credential transmission and protocol anomalies in packet captures.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>TryHackMe — Network Fundamentals:</strong> Completing the Network Fundamentals path covering OSI model, TCP/IP, DNS, and network addressing with practical exercises.</li>
-                        <li><strong>Local Kali and Ubuntu Lab:</strong> Setting up a local isolated lab environment using Kali Linux and an Ubuntu target VM to practice authorized scanning and packet analysis without touching external systems.</li>
-                        <li><strong>Wireshark Packet Capture Practice:</strong> Capturing local network traffic, applying display filters for specific protocols, and analyzing HTTP, DNS, and FTP packet flows to identify cleartext data and protocol behavior.</li>
-                        <li><strong>Authorized Nmap Scan on Lab Machine Only:</strong> Running initial Nmap scans against the local lab VM to enumerate open ports and service banners, restricted strictly to the approved local machine.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Identify all open ports on a lab VM using authorized Nmap scans. For each visible service, document the port, protocol, software version from the banner, the legitimate purpose of that service, and the specific risk it presents if misconfigured or left unpatched. Produce a common services reference sheet and submit Wireshark screenshots showing packet-level traffic from at least two distinct protocols.</p>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 8 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 8: API Security — GraphQL, Object Properties and Inventory Risk</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>Mass assignment — identifying API endpoints that accept and apply user-supplied fields to internal objects without explicit allowlisting, allowing attackers to write to fields such as role, balance, or isAdmin that the application never intended to expose.</li>
-                        <li>Excessive data exposure and object property authorization — analyzing API responses for fields returned beyond what the consuming UI renders, and testing whether those fields contain sensitive data or writable properties accessible without authorization checks.</li>
-                        <li>GraphQL introspection and authorization flaws — using introspection queries to enumerate the full schema, identifying sensitive types and resolvers, and testing whether authorization is enforced at the resolver level or only at the gateway.</li>
-                        <li>API versioning and shadow endpoints — discovering deprecated API versions, undocumented paths, and shadow endpoints that bypass controls present in the current production version.</li>
-                        <li>Security misconfiguration in APIs — identifying verbose error messages, exposed debug endpoints, stack traces in responses, missing security headers, and permissive CORS policies across API surfaces.</li>
-                        <li>Unsafe consumption of third-party APIs — understanding how APIs that trust and relay third-party data without timeout controls, schema validation, or sanitization introduce server-side injection and SSRF risks.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>PortSwigger — GraphQL API Vulnerabilities:</strong> Exploiting introspection to map the full schema, identifying authorization gaps at the resolver level, and chaining introspection data with BOLA to access sensitive objects.</li>
-                        <li><strong>PortSwigger — API Testing:</strong> Continuing structured API testing exercises covering parameter discovery, hidden endpoint enumeration, and server-side parameter pollution in API contexts.</li>
-                        <li><strong>PortSwigger — NoSQL Injection:</strong> Injecting NoSQL operator payloads into MongoDB-backed query parameters to bypass authentication and extract data outside the intended query scope.</li>
-                        <li><strong>crAPI Advanced Tasks:</strong> Completing advanced crAPI challenges covering mass assignment on vehicle management endpoints, excessive data exposure in user profile responses, and shop API authorization flaws.</li>
-                        <li><strong>VAmPI Authorization Tasks:</strong> Extending the Week 7 VAmPI authorization matrix to cover object property-level access control, testing whether sensitive response fields can be written back via PUT/PATCH without authorization.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Prepare a complete API attack surface map for a chosen lab target. The map should cover all discovered endpoints with HTTP methods, authentication requirements, role access expectations, token types observed, and a test case for each entry. The completed map forms the basis of the API mini assessment report submitted alongside GraphQL introspection notes and an API test checklist.</p>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 7 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 7: API Security — REST, Tokens, Discovery and Authorization</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>REST API structure and JSON requests — mapping resource-based routing, understanding HTTP verb semantics in API contexts, and tracing how API parameters differ from traditional web application inputs.</li>
-                        <li>Bearer tokens, JWT usage, and session flow — analyzing how APIs authenticate requests, tracing token lifecycle from issuance to expiry, and identifying token handling weaknesses in API consumers.</li>
-                        <li>Endpoint discovery through UI, JavaScript, Swagger, and traffic — building endpoint inventories by crawling application traffic, reviewing bundled JS files, and parsing exposed OpenAPI/Swagger documentation.</li>
-                        <li>BOLA and BFLA testing — verifying object-level authorization by substituting identifiers across user sessions and testing function-level enforcement gaps that allow privilege abuse without ownership of the target resource.</li>
-                        <li>Rate limits, resource use, and test-case planning — identifying missing rate limiting on sensitive API operations and structuring API test cases around OWASP API Top 10 categories.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>PortSwigger — API Testing:</strong> Performed endpoint discovery using Burp's crawl and audit workflow, identified undocumented API endpoints, and exploited server-side parameter pollution in API inputs.</li>
-                        <li><strong>PortSwigger — GraphQL API Vulnerabilities:</strong> Exploited introspection to enumerate the full schema, identified alias-based rate limit bypass, and tested for BOLA via GraphQL query parameter substitution.</li>
-                        <li><strong>VAmPI:</strong> Built a complete Postman collection against the VAmPI REST API, systematically tested each endpoint for BOLA by substituting user identifiers, confirmed unauthorized data access, and documented the full authorization matrix.</li>
-                        <li><strong>crAPI:</strong> Explored the Completely Ridiculous API to identify mass assignment, BFLA on vehicle management endpoints, and excessive data exposure in API responses returning fields beyond what the UI consumed.</li>
-                        <li><strong>Juice Shop:</strong> Completed API-focused challenge tasks including accessing other users' baskets via BOLA and bypassing API-level rate limiting on sensitive operations.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Identified and documented a Broken Object Level Authorization (BOLA) vulnerability in the VAmPI lab API. Built a structured endpoint inventory covering all discovered routes, HTTP methods, authentication requirements, and authorization behavior. Produced a professional API pentesting report with cross-user access proof of concept, business impact, and remediation recommendations.</p>
-                </div>
-                <div class="pt-2 border-t border-slate-800/60">
-                    <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <a href="https://ytsatyam.github.io/Submissions/Week%207/Weekly%20Challenge/API%20Pentesting%20Report%20-%20Broken%20Object%20Level%20Authorization%20%28BOLA%29.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                            <div class="flex-1"><p class="text-sm font-medium text-slate-200">API Pentesting Report — BOLA</p><p class="text-xs text-slate-500 mono">Authorization finding with remediation (.pdf)</p></div>
-                            <span class="text-slate-500 text-xs shrink-0">↗</span>
-                        </a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%207/endpoint%20inventory%20-%20Sheet1.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                            <div class="flex-1"><p class="text-sm font-medium text-slate-200">Endpoint Inventory</p><p class="text-xs text-slate-500 mono">Full API route and auth matrix (.pdf)</p></div>
-                            <span class="text-slate-500 text-xs shrink-0">↗</span>
-                        </a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%207/Postman%20Collection%20-%20Week%207%20-%20VAmPI%20API%20Security.postman_collection.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                            <div class="flex-1"><p class="text-sm font-medium text-slate-200">Postman Collection — VAmPI API Security</p><p class="text-xs text-slate-500 mono">Exported test collection (.pdf)</p></div>
-                            <span class="text-slate-500 text-xs shrink-0">↗</span>
-                        </a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%207/Postman%20Collection%20-%20Week%207%20-%20VAmPI%20API%20Security.postman_collection.json" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                            <div class="flex-1"><p class="text-sm font-medium text-slate-200">Postman Collection — Raw JSON</p><p class="text-xs text-slate-500 mono">Importable collection file (.json)</p></div>
-                            <span class="text-slate-500 text-xs shrink-0">↗</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 6 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 6: Modern Web Weaknesses and Advanced Request Handling</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li>CORS misconfiguration — identifying permissive Access-Control-Allow-Origin policies and testing cross-origin credential leakage from trusted subdomains and null origin handling.</li>
-                        <li>JWT attacks and token handling — exploiting algorithm confusion, none algorithm acceptance, weak secret brute-forcing, and JWK header injection to forge signed tokens.</li>
-                        <li>WebSockets testing — intercepting and replaying WebSocket frames to test for injection, authentication bypass, and server-side state manipulation.</li>
-                        <li>HTTP Host header attacks — testing virtual host routing assumptions, password reset poisoning, and cache poisoning via manipulated Host values.</li>
-                        <li>Web cache poisoning and web cache deception — identifying unkeyed input reflection in cached responses and separating cache poisoning from cache deception attack models.</li>
-                        <li>Insecure deserialization — recognizing serialized object patterns in Java, PHP, and Python contexts and understanding gadget chain exploitation concepts.</li>
-                        <li>Prototype pollution — tracing property injection into Object.prototype via query parameters, JSON input, and DOM-based sources affecting downstream application logic.</li>
-                        <li>Race conditions — applying single-packet attack techniques to exploit time-of-check to time-of-use windows in limit enforcement and workflow logic.</li>
-                        <li>Request smuggling awareness — understanding CL.TE and TE.CL desync models and the conditions that make front-end/back-end disagreements exploitable.</li>
-                    </ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1 text-slate-300">
-                        <li><strong>PortSwigger — CORS:</strong> Exploited misconfigured ACAO policies including reflected origin trust and null origin allowance to demonstrate cross-origin credential theft.</li>
-                        <li><strong>PortSwigger — JWT Attacks:</strong> Forged tokens by exploiting algorithm confusion between RS256 and HS256, bypassed signature verification via the none algorithm, and cracked weak secrets.</li>
-                        <li><strong>PortSwigger — WebSockets:</strong> Intercepted live WebSocket messages in Burp, manipulated frame content to test for stored XSS and authentication state issues.</li>
-                        <li><strong>PortSwigger — HTTP Host Header Attacks:</strong> Poisoned password reset links via Host header manipulation and identified routing-based SSRF through ambiguous Host values.</li>
-                        <li><strong>PortSwigger — Web Cache Poisoning & Deception:</strong> Identified unkeyed headers reflected into cached pages and constructed deception scenarios exploiting cache key exclusions.</li>
-                        <li><strong>PortSwigger — Insecure Deserialization:</strong> Modified serialized PHP and Java objects to escalate privileges and achieve remote code execution via known gadget chains.</li>
-                        <li><strong>PortSwigger — Prototype Pollution:</strong> Injected prototype properties via URL query parameters and JSON payloads, observing propagation into application logic and DOM sinks.</li>
-                        <li><strong>PortSwigger — Race Conditions:</strong> Used Burp's parallel request engine to win race windows in coupon redemption and account limit enforcement scenarios.</li>
-                        <li><strong>PortSwigger — Request Smuggling:</strong> Confirmed CL.TE and TE.CL desync conditions using timing-based detection and poisoned the back-end queue to intercept subsequent requests.</li>
-                    </ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Selected insecure deserialization as the advanced topic. Prepared a structured verbal explanation covering gadget chain mechanics and parser-level controls, accompanied by a live lab request example demonstrating object manipulation and privilege escalation.</p>
-                </div>
-                <div class="pt-2 border-t border-slate-800/60">
-                    <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <a href="https://ytsatyam.github.io/Submissions/Week%206/Advanced%20Web%20Security%20Notes.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors">
-                            <div class="flex-1"><p class="text-sm font-medium text-slate-200">Advanced Web Security Notes</p><p class="text-xs text-slate-500 mono">Full topic reference notes (.pdf)</p></div>
-                            <span class="text-slate-500 text-xs shrink-0">↗</span>
-                        </a>
-                        <details class="bg-slate-950/40 border border-slate-800 hover:border-cyan-800/60 rounded-lg transition-colors">
-                            <summary class="flex items-center gap-3 p-3 cursor-pointer select-none">
-                                <div class="flex-1"><p class="text-sm font-medium text-slate-200">Lab Evidence</p><p class="text-xs text-slate-500 mono">23 lab screenshots (.png)</p></div>
-                                <span class="text-slate-500 text-xs">▼</span>
-                            </summary>
-                            <div class="grid grid-cols-4 gap-1.5 p-3 pt-2">
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202229.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202229.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 1"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202327.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202327.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 2"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202339.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202339.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 3"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202355.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202355.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 4"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202545.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202545.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 5"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202611.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202611.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 6"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202641.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202641.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 7"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202708.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20202708.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 8"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20204456.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20204456.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 9"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20205001.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-20%20205001.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 10"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-22%20214138.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-22%20214138.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 11"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20131835.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20131835.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 12"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20211316.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20211316.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 13"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20211940.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20211940.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 14"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20212336.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-23%20212336.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 15"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20012100.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20012100.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 16"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20013004.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20013004.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 17"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20013439.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20013439.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 18"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014317.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014317.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 19"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014329.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014329.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 20"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014406.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014406.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 21"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014421.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014421.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 22"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014518.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%206/Lab%20Evidence/Screenshot%202026-07-24%20014518.png" loading="lazy" class="w-full h-full object-cover" alt="Lab evidence 23"></a>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 5 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 5: File, Path, SSRF and XML Parser Testing</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong>
-                    <ul class="list-disc pl-5 space-y-1"><li>Path traversal and local file read — constructing traversal sequences to escape the application's intended directory scope and read arbitrary files from the server filesystem.</li><li>File upload validation, extension checks, and MIME checks — testing bypass techniques including double extensions, content-type spoofing, and null byte injection to upload executable content.</li><li>SSRF discovery and metadata-risk awareness — identifying server-side request triggers and testing access to internal services and cloud metadata endpoints.</li><li>XXE detection and parser-hardening concepts — injecting external entity declarations into XML inputs to read local files and probe internal network services.</li><li>Evidence discipline for sensitive-file findings — structuring documentation for file-access vulnerabilities including safe reproduction steps and redacting sensitive output.</li></ul>
-                </div>
-                <div>
-                    <strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong>
-                    <ul class="list-disc pl-5 space-y-1"><li><strong>PortSwigger — Path Traversal:</strong> Exploited absolute and relative traversal sequences including cases requiring bypass of stripping and encoding defenses.</li><li><strong>PortSwigger — File Upload Vulnerabilities:</strong> Uploaded web shells by bypassing content-type validation, extension blocklists, and file signature checks.</li><li><strong>PortSwigger — SSRF:</strong> Exploited basic and blind SSRF to reach internal admin endpoints and confirmed OOB interaction via Burp Collaborator.</li><li><strong>PortSwigger — XXE Injection:</strong> Injected external entities to retrieve /etc/passwd, exploited XXE via SVG and XLSX file upload vectors, and tested blind XXE via OOB exfiltration.</li><li><strong>Juice Shop & DVWA:</strong> Completed file upload challenge tasks and bypassed server-side restrictions to execute a PHP web shell.</li></ul>
-                </div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80">
-                    <strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong>
-                    <p class="text-xs text-slate-400 leading-relaxed">Produced a Blind XXE lab report documenting the vulnerable XML input, injected payload, OOB confirmation, impact, and remediation covering parser hardening and DTD processing controls.</p>
-                </div>
-                <div class="pt-2 border-t border-slate-800/60">
-                    <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <a href="https://ytsatyam.github.io/Submissions/Week%205/Weekly%20Challenge/Blind%20XXE%20Lab%20Report%20-%20Satyam.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">Blind XXE Lab Report</p><p class="text-xs text-slate-500 mono">Technical finding with OOB evidence (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%205/Weekly%20Challenge/File%20Upload%20Security%20Checklist.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">File Upload Security Checklist</p><p class="text-xs text-slate-500 mono">Upload bypass testing reference (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%205/Weekly%20Challenge/SSRF%20Notes.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">SSRF Notes</p><p class="text-xs text-slate-500 mono">Discovery patterns and metadata risk (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                    </div>
-                </div>
-            </div>
-        </details>
-
-        <!-- WEEK 4 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 4: Authorization, Authentication and Business Logic</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong><ul class="list-disc pl-5 space-y-1"><li>IDOR and broken access control — mapping object reference patterns and testing unauthorized object access across user sessions.</li><li>Horizontal and vertical privilege escalation — distinguishing lateral access between same-role users versus escalation into higher-privilege functions.</li><li>Authentication flaws, password reset logic weaknesses, and MFA concept review.</li><li>OAuth testing flow — tracing authorization code handling, redirect URI mismatches, and state parameter validation gaps.</li><li>Business logic test case design — documenting workflow abuse scenarios and edge-case input chains.</li></ul></div>
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong><ul class="list-disc pl-5 space-y-1"><li><strong>PortSwigger — Access Control, Authentication, OAuth, Business Logic.</strong></li><li><strong>Juice Shop:</strong> Access-control challenge set including admin panel access and order manipulation.</li><li><strong>VAmPI:</strong> IDOR and broken object-level access control findings against the REST API.</li></ul></div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80"><strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong><p class="text-xs text-slate-400 leading-relaxed">Performed an IDOR test, confirmed unauthorized data exposure, and produced a professional finding with impact assessment and remediation guidance. Also compiled a business logic checklist.</p></div>
-                <div class="pt-2 border-t border-slate-800/60"><strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong><div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><a href="https://ytsatyam.github.io/Submissions/Week%204/Weekly%20Challenge/IDOR%20Lab%20Report%20-%20Satyam.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">IDOR Lab Report</p><p class="text-xs text-slate-500 mono">Professional finding with remediation (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a><a href="https://ytsatyam.github.io/Submissions/Week%204/Weekly%20Challenge/Authentication%20finding%20report%20%26%20business%20logic%20checklist-Satyam.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">Auth Finding & Business Logic Checklist</p><p class="text-xs text-slate-500 mono">Combined finding report (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a></div></div>
-            </div>
-        </details>
-
-        <!-- WEEK 3 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 3: Browser-Side Testing — XSS, CSRF, DOM Issues and Clickjacking</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong><ul class="list-disc pl-5 space-y-1"><li>Reflected XSS, stored XSS, and DOM XSS — context determines exploitability and payload construction rules.</li><li>CSRF mechanics, SameSite cookie behavior, and anti-CSRF token validation.</li><li>Clickjacking and frame protection — testing X-Frame-Options and CSP frame-ancestors directives.</li><li>CSP awareness and client-side testing notes — evaluating policy strictness and bypass vectors.</li></ul></div>
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong><ul class="list-disc pl-5 space-y-1"><li><strong>PortSwigger — XSS, DOM-Based Vulnerabilities, CSRF, Clickjacking.</strong></li><li><strong>Juice Shop & DVWA:</strong> Reflected and stored XSS at multiple security levels, documenting output encoding failures.</li></ul></div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80"><strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong><p class="text-xs text-slate-400 leading-relaxed">Created a structured CSRF finding report documenting payload context, attack prerequisites, reproduction steps, impact, and remediation covering token implementation and SameSite policy.</p></div>
-                <div class="pt-2 border-t border-slate-800/60"><strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong><div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><a href="https://ytsatyam.github.io/Submissions/Week%203/Weekly%20Challenge/VAPT%20CSRF%20Report%20-%20Satyam.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">VAPT CSRF Report</p><p class="text-xs text-slate-500 mono">Browser-side finding with payload context (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a></div></div>
-            </div>
-        </details>
-
-        <!-- WEEK 2 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 2: Injection Testing — SQLi, Command Injection and SSTI</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong><ul class="list-disc pl-5 space-y-1"><li>SQL injection types — in-band, inferential, and out-of-band; UNION, boolean, and time-based testing logic.</li><li>Command injection indicators — OS command concatenation patterns and shell metacharacter handling.</li><li>Server-side template injection detection — probe payloads to identify template engines and confirm code execution.</li><li>Input validation versus output encoding — how each defense operates at a different layer.</li></ul></div>
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong><ul class="list-disc pl-5 space-y-1"><li><strong>PortSwigger — SQL Injection, Command Injection, SSTI.</strong></li><li><strong>DVWA & Juice Shop:</strong> SQLi at multiple security levels, login bypass, and injection challenge set.</li></ul></div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80"><strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong><p class="text-xs text-slate-400 leading-relaxed">Identified a command injection weakness. Documented the vulnerable parameter, payload, raw request, confirmed execution output, impact, and remediation.</p></div>
-                <div class="pt-2 border-t border-slate-800/60"><strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong><div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"><a href="https://ytsatyam.github.io/Submissions/Week%202/Weekly%20Challenge/VAPT%20Command%20Injection%20Report%20-%20Satyam.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">VAPT Command Injection Report</p><p class="text-xs text-slate-500 mono">Injection finding with payload documentation (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a></div></div>
-            </div>
-        </details>
-
-        <!-- WEEK 1 -->
-        <details class="group bg-slate-900/40 border-2 border-slate-800 rounded-xl overflow-hidden open:border-cyan-500/30 transition-all duration-200">
-            <summary class="flex items-center justify-between p-5 cursor-pointer select-none bg-slate-900/60 hover:bg-slate-900 text-white font-bold mono text-sm sm:text-base">
-                <span>Week 1: Web Foundations, Burp Suite and Information Disclosure</span>
-                <span class="text-slate-400 group-open:rotate-180 transition-transform duration-200 text-xs shrink-0 ml-4">▼</span>
-            </summary>
-            <div class="p-6 border-t border-slate-800/60 space-y-5 text-sm text-slate-300">
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Topics Covered</strong><ul class="list-disc pl-5 space-y-1"><li>VAPT testing workflows and ethical boundaries for legal infrastructure scoping.</li><li>HTTP methods, headers, cookies, sessions, and status codes — data transit behavior across the web layer.</li><li>Authentication versus authorization — weak session validation versus privilege escalation design flaws.</li><li>Burp proxy setup, Repeater, Intruder, Decoder, and Comparer — core tool workflow for request interception and replay.</li><li>Information disclosure patterns — identifying sensitive stack details leaked through error messages and response headers.</li></ul></div>
-                <div><strong class="text-slate-400 block uppercase tracking-wider text-xs font-medium mono mb-1.5">Lab Work</strong><ul class="list-disc pl-5 space-y-1"><li><strong>Burp Suite Community Edition:</strong> Proxy listener setup, real-time request interception, session replay.</li><li><strong>PortSwigger — Essential Skills & Information Disclosure.</strong></li><li><strong>OWASP Juice Shop & DVWA:</strong> Introductory challenge tasks, XSS vectors, and authentication parameter testing.</li></ul></div>
-                <div class="bg-slate-950/40 p-4 rounded-lg border border-slate-800/80"><strong class="text-amber-400 block text-xs font-medium mono uppercase tracking-wider mb-1">Weekly Challenge</strong><p class="text-xs text-slate-400 leading-relaxed">Intercepted a full login request in Burp, broke down header tracking values, and compiled an attack surface observation report highlighting easily leaked sensitive parameters.</p></div>
-                <div class="pt-2 border-t border-slate-800/60">
-                    <strong class="text-emerald-400 block text-xs font-medium mono uppercase tracking-wider mb-3">Submission Artifacts</strong>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <a href="https://ytsatyam.github.io/Submissions/Week%201/HTTP%20Notes/Week%201-%20Web%20Foundations%20-%20HTTP%2C%20Burp%20Suite%20and%20Information%20Disclosure.md" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">HTTP Notes</p><p class="text-xs text-slate-500 mono">Burp Suite & disclosure write-up (.md)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%201/Information%20disclosure%20report/Information%20Disclosure%20Vulnerability%20Report.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">Information Disclosure Report</p><p class="text-xs text-slate-500 mono">Full vulnerability report (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                        <a href="https://ytsatyam.github.io/Submissions/Week%201/Weekly%20Challenge/weeklychallenge-1.pdf" target="_blank" rel="noopener" class="flex items-center gap-3 bg-slate-950/40 hover:bg-slate-800 border border-slate-800 hover:border-cyan-800/60 rounded-lg p-3 transition-colors"><div class="flex-1"><p class="text-sm font-medium text-slate-200">Weekly Challenge Writeup</p><p class="text-xs text-slate-500 mono">Login request breakdown (.pdf)</p></div><span class="text-slate-500 text-xs shrink-0">↗</span></a>
-                        <details class="bg-slate-950/40 border border-slate-800 hover:border-cyan-800/60 rounded-lg transition-colors">
-                            <summary class="flex items-center gap-3 p-3 cursor-pointer select-none"><div class="flex-1"><p class="text-sm font-medium text-slate-200">Burp Screenshots</p><p class="text-xs text-slate-500 mono">8 proxy capture images (.png)</p></div><span class="text-slate-500 text-xs">▼</span></summary>
-                            <div class="grid grid-cols-4 gap-1.5 p-3 pt-0">
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20213355.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20213355.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 1"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20213516.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20213516.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 2"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214605.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214605.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 3"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214823.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214823.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 4"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214837.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214837.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 5"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214910.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20214910.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 6"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20215020.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20215020.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 7"></a>
-                                <a href="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20220011.png" target="_blank" rel="noopener" class="block aspect-square rounded overflow-hidden border border-slate-800 hover:border-cyan-700"><img src="https://ytsatyam.github.io/Submissions/Week%201/Burp%20Screenshots/Screenshot%202026-06-24%20220011.png" loading="lazy" class="w-full h-full object-cover" alt="Burp screenshot 8"></a>
-                            </div>
-                        </details>
-                    </div>
-                    <p class="text-xs text-slate-500 mt-3">Prefer browsing on GitHub? <a href="https://github.com/ytsatyam/ytsatyam.github.io/tree/main/Submissions/Week%201" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">View raw folder ↗</a><span class="block mt-0.5">PDFs there may only show page 1 on mobile — use the links above instead.</span></p>
-                </div>
-            </div>
-        </details>
-
-        </div>
-    </section>
-
-    <footer class="mt-24 border-t border-slate-800 pt-6 text-center text-xs text-slate-500 mono">
-        <p>Designed for real-time internship tracking • Powered by Tailwind CSS</p>
-    </footer>
-
-</div>
+<div class="w ct" id="contact"><h2 class="rv">Letâ€™s build something.</h2><a class="em rv" href="mailto:satyamjims@gmail.com">satyamjims@gmail.com</a>
+<div class="bt rv"><a class="btn" href="resume.pdf" target="_blank" rel="noopener">View resume</a><button class="btn p" id="cp" type="button">Copy email</button><a class="btn" href="https://linkedin.com/in/satyam-shiv" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/YTsatyam" target="_blank" rel="noopener">GitHub</a></div></div>
+</main>
+<footer class="f"><div class="w">Satyam Shiv, Delhi</div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement,rm=matchMedia("(prefers-reduced-motion:reduce)").matches,sl=ms=>new Promise(r=>setTimeout(r,rm?0:ms));
+$("#th").onclick=()=>{const d=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=d?"light":"dark"};
+const bar=$("#bar"),tl=$("#tl");function sc(){const m=root.scrollHeight-innerHeight;bar.style.transform="scaleX("+(m>0?scrollY/m:0)+")";const r=tl.getBoundingClientRect();tl.style.setProperty("--p",Math.max(0,Math.min(1,(innerHeight*.65-r.top)/r.height)))}addEventListener("scroll",sc,{passive:true});sc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.1});$$(".rv").forEach(e=>io.observe(e));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.disconnect();$$("#st b").forEach(el=>{const n=+el.dataset.n,s=el.dataset.s,t0=performance.now();(function f(t){const k=rm?1:Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v+(k>=1?s:"");if(k<1)requestAnimationFrame(f)})(t0)})}),{threshold:.4});co.observe($("#st"));
+$("#cp").onclick=async function(){try{await navigator.clipboard.writeText("satyamjims@gmail.com");this.textContent="Copied"}catch(e){this.textContent="satyamjims@gmail.com"}setTimeout(()=>this.textContent="Copy email",2200)};
+const mas=$$(".mas"),eyes=mas.map(m=>m.querySelector(".eyes")),setS=s=>mas.forEach(m=>m.dataset.s=s);
+function look(x,y){mas.forEach((m,i)=>{const r=m.getBoundingClientRect(),dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/220);eyes[i].style.transform="translate("+dx/d*4.5*k+"px,"+dy/d*3.5*k+"px)"})}
+addEventListener("pointermove",e=>{if(e.pointerType==="mouse")look(e.clientX,e.clientY)});
+if(!rm)setInterval(()=>{if(!matchMedia("(hover:hover)").matches)look(Math.random()*innerWidth,Math.random()*innerHeight*.6)},2600);
+(function(){const h=$(".hero");h.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=h.getBoundingClientRect();h.style.setProperty("--mx",e.clientX-r.left+"px");h.style.setProperty("--my",e.clientY-r.top+"px")})})();
+const D={build:{q:"What has he built?",t:[["search_projects('agents')","5 projects"],["read_scores()","15/15 and 30/30"]],a:"Five projects. An MCP agent that picked the right tool on 15 of 15 test tasks. A text-to-SQL agent with guardrails that answered 30 of 30 questions. A helpdesk agent that cites its sources and redacts personal data. An LLM router, and a Chrome extension that checks JWTs and CORS settings. He scores his agents on fixed test sets instead of demoing them once."},
+sec:{q:"What is his security background?",t:[["get_experience('security')","2 internships"],["list_credentials()","1 certificate"]],a:"Three months at Comply Strike learning VAPT through hands-on labs, after a one-month internship at Secure Strike. He has practiced web and API testing in Burp Suite, including GraphQL, and written a Python recon framework. He also holds a TryHackMe web application pentesting certificate. He is upfront that this was training and tool-building, not live client work."},
+lead:{q:"Has he led people?",t:[["get_experience('leadership')","E-Cell JIMS"]],a:"Yes. He is Vice President of E-Cell JIMS and leads about 40 students across six departments. He ran recruitment from about 100 applicants down to about 20 selections, and keeps a monthly event or guest lecture running."},
+hire:{q:"Why should I hire him?",t:[["compare_evidence()","3 signals"]],a:"He tests his own work before anyone else does: fixed question sets, scored results, attacks on his own guardrails. He can build the agent and has practiced attacking the kind of systems it runs on. He has also run a 40-person team, so he can work with people, not just prompts."},
+want:{q:"What is he looking for?",t:[["get_goals()","1 match"]],a:"An AI engineering internship where the agents have to be correct, not just impressive: tool use, data access, support, or security-adjacent work. He is a final-year BCA student in Delhi. The email address is in the contact section."},
+weak:{q:"What is his weakest point?",t:[["audit_profile()","1 gap found"]],a:"Experience. He has a few months of internships, mostly learning and building, and no full-time role yet. What he has instead is evidence: scored tests, attack tests on his own guardrails, and a team he leads. He would rather you check than take his word for it."}};
+$("#ch").innerHTML=Object.keys(D).map(k=>"<button type=button data-k="+k+">"+D[k].q+"</button>").join("");
+let tok=0;async function run(k){const my=++tok,o=$("#out"),d=D[k],live=()=>my===tok;setS("think");o.innerHTML="";const add=h=>{const p=document.createElement("div");p.innerHTML=h;o.appendChild(p);return p};add("<span class=u>you</span> "+d.q);await sl(450);for(const [c,r] of d.t){if(!live())return;const p=add("<span class=t>call</span> "+c+" ...");await sl(700);if(!live())return;p.innerHTML="<span class=t>call</span> "+c+" <span class=ok>"+r+"</span>"}if(!live())return;await sl(300);if(!live())return;setS("talk");const a=add("<span class=u>agent</span> <span class=ans></span>").querySelector(".ans");if(rm)a.textContent=d.a;else for(const ch of d.a){if(!live())return;a.textContent+=ch;await sl(8)}setS("idle")}
+$("#ch").onclick=e=>{const b=e.target.closest("button");if(b)run(b.dataset.k)};
+const cio=new IntersectionObserver(es=>{if(es[0].isIntersecting){cio.disconnect();run("build")}},{threshold:.4});cio.observe($(".con"));
+</script>
 </body>
 </html>
+
